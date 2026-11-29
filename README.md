@@ -1,1 +1,39 @@
-IyBTaHV0dGxlIHdhcmVob3VzZQoKQSBzbWFsbCB3YXJlaG91c2UgbWFuYWdlbWVudCBhcHAgd2l0aCBhIDI1LXBvaW50IGZsb29yIG1hcC4gVGVjaG5pY2lhbnMgbW92ZSBwYWxsZXRzIHRocm91Z2ggQTEsIGF1ZGl0b3JzIGluc3BlY3Qgc3RvY2sgYW5kIG9jY3VwYW5jeSBoaXN0b3J5LCBhbmQgYWRtaW5zIG1hbmFnZSB1c2VyIGFjY2Vzcy4KCi0gW0FQSSByZXBvc2l0b3J5IGFuZCBzZXR1cF0oaHR0cHM6Ly9naXRodWIuY29tL3Jpc2hhdnNpbmdoYW5pYTAxL2Flb25zY2FuLXdhcmVob3VzZS1hcGkpCi0gW0Rlc2lnbiBkZWNpc2lvbnNdKERFU0lHTi5tZCkKLSBbQUkgYXNzaXN0YW5jZSBhbmQgdmVyaWZpY2F0aW9uXShBSV9VU0FHRS5tZCkKCiMjIFJ1biBsb2NhbGx5CgpVc2UgUHl0aG9uIDMuMTMgZm9yIHRoZSBBUEkgYW5kIE5vZGUuanMgMjIgb3IgbmV3ZXIgZm9yIHRoZSBVSS4KCjEuIENsb25lIGJvdGggcmVwb3NpdG9yaWVzLiBJbiB0aGUgQVBJIGRpcmVjdG9yeSwgYWN0aXZhdGUgYSB2aXJ0dWFsIGVudmlyb25tZW50IGFuZCBpbnN0YWxsIGByZXF1aXJlbWVudHMudHh0YC4gU2V0IGBTUUxJVEVfUEFUSGAgaWYgdXNpbmcgYSBzZXBhcmF0ZSBldmFsdWF0aW9uIGRhdGFiYXNlLgoyLiBTZXQgdGhlIHNpeCBgRVZBTF97QURNSU4sQVVESVRPUixURUNITklDSUFOfV97VVNFUk5BTUUsUEFTU1dPUkR9YCB2YXJpYWJsZXMgaW4gdGhlIGVudmlyb25tZW50IHNoYXJlZCBieSBBUEkgc2V0dXAgYW5kIHRoZSB0ZXN0IHJ1bm5lci4gU3VwcGx5IGRpc3RpbmN0IGRpc3Bvc2FibGUgY3JlZGVudGlhbHMuIFJ1biBgcHl0aG9uIG1hbmFnZS5weSBtaWdyYXRlIC0tbm9pbnB1dGAsIGBweXRob24gbWFuYWdlLnB5IHNlZWRfZGVtb2AsIHRoZW4gYHB5dGhvbiBtYW5hZ2UucHkgcnVuc2VydmVyIDEyNy4wLjAuMTo4MDAwIC0tbm9yZWxvYWRgLgozLiBJbiB0aGlzIHJlcG9zaXRvcnksIHJ1biBgbnBtIGluc3RhbGxgLCB0aGVuIGBucG0gc3RhcnRgLiBPcGVuIFt0aGUgbG9jYWwgc2lnbi1pbiBzY3JlZW5dKGh0dHA6Ly8xMjcuMC4wLjE6NTE3My8jL2xvZ2luKSBhbmQgdXNlIG9uZSBvZiB0aGUgYWNjb3VudHMgeW91IHNlZWRlZC4KCnwgVmFyaWFibGUgfCBQdXJwb3NlIHwKfCAtLS0gfCAtLS0gfAp8IGBIT1NUYCwgYFBPUlRgIHwgVml0ZSBiaW5kIGFkZHJlc3MgYW5kIHBvcnQsIGRlZmF1bHRpbmcgdG8gYDEyNy4wLjAuMWAgYW5kIGA1MTczYCB8CnwgYEFQSV9CQVNFX1VSTGAgfCBEamFuZ28gb3JpZ2luIGZvciB0ZXN0cyBhbmQgdGhlIFVJLCBkZWZhdWx0aW5nIHRvIGBodHRwOi8vMTI3LjAuMC4xOjgwMDBgIHwKfCBgVklURV9BUElfQkFTRV9VUkxgLCBgUkVBQ1RfQVBQX0FQSV9CQVNFX1VSTGAgfCBBbHRlcm5hdGUgVUkgYnVpbGQgY29uZmlndXJhdGlvbiBzdXBwbGllZCBieSB0aGUgZXZhbHVhdG9yIHwKfCBgVUlfQkFTRV9VUkxgLCBgQkFTRV9VUkxgIHwgUGxheXdyaWdodOKAmXMgVUkgdGFyZ2V0LCBpbiB0aGF0IG9yZGVyLCBkZWZhdWx0aW5nIHRvIGBodHRwOi8vMTI3LjAuMC4xOjUxNzNgIHwKfCBgUExBWVdSSUdIVF9KU09OX09VVFBVVF9GSUxFYCB8IFBhdGggdG8gdGhlIGZ1bGwgUGxheXdyaWdodCBKU09OIHJlcG9ydCwgZGVmYXVsdGluZyB0byBgcGxheXdyaWdodC1yZXN1bHRzLmpzb25gIHwKCkhvc3RlZCBkZW1vIHVzZXJuYW1lcyBhcmUgYGRlbW9fYWRtaW5gLCBgZGVtb19hdWRpdG9yYCwgYW5kIGBkZW1vX3RlY2huaWNpYW5gLiBIb3N0ZWQgcGFzc3dvcmRzIGFyZSBzdXBwbGllZCBwcml2YXRlbHkgdG8gdGhlIG9yZ2FuaXplci4KCiMjIEhvc3RpbmcKClRoZSBIVFRQUyBkZW1vIGlzIHBlbmRpbmcuIFRoZSBBUEkgY2FuIHJ1biBvbiBhIFB5dGhvbkFueXdoZXJlIGZyZWUgd2ViIGFwcCB3aXRoIHBlcnNpc3RlbnQgU1FMaXRlLiBUaGUgVUkgY2FuIGRlcGxveSB0aHJvdWdoIHRoZSBpbmNsdWRlZCBHaXRIdWIgUGFnZXMgd29ya2Zsb3cgb25jZSBpdHMgQVBJIG9yaWdpbiBpcyBjb25maWd1cmVkLgoKIyMgVGVzdHMKCktlZXAgYm90aCBzZXJ2ZXJzIHJ1bm5pbmcsIGFuZCBleHBvcnQgdGhlIHNhbWUgc2l4IGV2YWx1YXRpb24gdmFyaWFibGVzIHVzZWQgdG8gc2VlZCB0aGUgZGF0YWJhc2UuIFJ1biBgbnB4IHBsYXl3cmlnaHQgaW5zdGFsbCBjaHJvbWl1bWAgb25jZSBhbmQgYG5wbSB0ZXN0YCB0byBydW4gdGhlIHN1aXRlLiBUaGUgc3VpdGUgdXNlcyBhIHJlYWwgVUkgYW5kIEFQSSwgY3JlYXRlcyBkaXNwb3NhYmxlIHRlc3QgZGF0YSwgYW5kIHRlc3RzIHN0b2NrIGNoYW5nZXMgYWNyb3NzIHR3byBzZXNzaW9ucywgdXNlciBhY2Nlc3MgY2hhbmdlcywgYW5kIGFuIGF1ZGl0b3LigJlzIHVzZSBvZiB0aGUgYXBwIG9uIGEgbmFycm93IHNjcmVlbi4gVXNlIGEgZGlzcG9zYWJsZSBsb2NhbCBkYXRhYmFzZSBmb3IgcmVwZWF0IHJ1bnMuCgpUaGUgcHJvZHVjdGlvbiBVSSBidWlsZCBwYXNzZWQgYW5kIFBsYXl3cmlnaHQgZGlzY292ZXJlZCBhbGwgdGhyZWUgdGVzdHMuIFRoZSBhdHRlbXB0ZWQgUGxheXdyaWdodCBydW4gZXhpdGVkIGR1cmluZyBDaHJvbWl1bSBzdGFydHVwIGJlZm9yZSBhc3NlcnRpb25zIGV4ZWN1dGVkLiBUaGUgcmVwb3NpdG9yeSBpbmNsdWRlcyBhIEdpdEh1YiBBY3Rpb25zIGpvYiB0byBydW4gdGhlIHNhbWUgdGVzdHMgYWdhaW5zdCBib3RoIGxvY2FsIHNlcnZlcnMgb24gVWJ1bnR1LiBTZWUgW3ZlcmlmaWNhdGlvbiBub3Rlc10oQUlfVVNBR0UubWQpIGZvciB0aGUgcnVuIGRldGFpbHMuCgojIyBMaW1pdGF0aW9ucwoKVGhpcyBpcyBhIHNpbmdsZS13YXJlaG91c2UgZGVtbyB3aXRoIG9uZSBzaHV0dGxlLiBNYXAgcG9sbGluZyBwYXVzZXMgd2hpbGUgdGhlIHRhYiBpcyBoaWRkZW4gYW5kIHJlc3VtZXMgd2hlbiBpdCBiZWNvbWVzIHZpc2libGUgYWdhaW4uIFNlZWRlZCBoaXN0b3J5IGlzIGxhYmVsbGVkIGFzIHNhbXBsZSBkYXRhLiBMaXZlIGNvdW50cyBhbmQgcmVjb3JkZWQgbW92ZW1lbnRzIHVzZSBVVEMuIFRoZSBzZWVkZWQgZGVtbyBhY2NvdW50cyBhcmUgcHJvdGVjdGVkIHNvIG9uZSByZXZpZXcgc2Vzc2lvbiBjYW5ub3QgbG9jayBvdXQgdGhlIG5leHQuCg==
+# Shuttle warehouse
+
+A small warehouse management app with a 25-point floor map. Technicians move pallets through A1, auditors inspect stock and occupancy history, and admins manage user access.
+
+- [API repository and setup](https://github.com/rishavsinghania01/aeonscan-warehouse-api)
+- [Design decisions](DESIGN.md)
+- [AI assistance and verification](AI_USAGE.md)
+
+## Run locally
+
+Use Python 3.13 for the API and Node.js 22 or newer for the UI.
+
+1. Clone both repositories. In the API directory, activate a virtual environment and install `requirements.txt`. Set `SQLITE_PATH` if using a separate evaluation database.
+2. Set the six `EVAL_{ADMIN,AUDITOR,TECHNICIAN}_{USERNAME,PASSWORD}` variables in the environment shared by API setup and the test runner. Supply distinct disposable credentials. Run `python manage.py migrate --noinput`, `python manage.py seed_demo`, then `python manage.py runserver 127.0.0.1:8000 --noreload`.
+3. In this repository, run `npm install`, then `npm start`. Open [the local sign-in screen](http://127.0.0.1:5173/#/login) and use one of the accounts you seeded.
+
+| Variable | Purpose |
+| --- | --- |
+| `HOST`, `PORT` | Vite bind address and port, defaulting to `127.0.0.1` and `5173` |
+| `API_BASE_URL` | Django origin for tests and the UI, defaulting to `http://127.0.0.1:8000` |
+| `VITE_API_BASE_URL`, `REACT_APP_API_BASE_URL` | Alternate UI build configuration supplied by the evaluator |
+| `UI_BASE_URL`, `BASE_URL` | Playwright’s UI target, in that order, defaulting to `http://127.0.0.1:5173` |
+| `PLAYWRIGHT_JSON_OUTPUT_FILE` | Path to the full Playwright JSON report, defaulting to `playwright-results.json` |
+
+Hosted demo usernames are `demo_admin`, `demo_auditor`, and `demo_technician`. Hosted passwords are supplied privately to the organizer.
+
+## Hosting
+
+The HTTPS demo is pending. The API can run on a PythonAnywhere free web app with persistent SQLite. The UI can deploy through the included GitHub Pages workflow once its API origin is configured.
+
+## Tests
+
+Keep both servers running, and export the same six evaluation variables used to seed the database. Run `npx playwright install chromium` once and `npm test` to run the suite. The suite uses a real UI and API, creates disposable test data, and tests stock changes across two sessions, user access changes, and an auditor’s use of the app on a narrow screen. Use a disposable local database for repeat runs.
+
+The production UI build passed. The [GitHub Actions verification run](https://github.com/rishavsinghania01/aeonscan-warehouse-ui/actions/runs/46244875901) passed the three Playwright tests against the React UI and Django API on Ubuntu. The full JSON report is available as the `playwright-json` artifact. See [verification notes](AI_USAGE.md) for details.
+
+## Limitations
+
+This is a single-warehouse demo with one shuttle. Map polling pauses while the tab is hidden and resumes when it becomes visible again. Seeded history is labelled as sample data. Live counts and recorded movements use UTC. The seeded demo accounts are protected so one review session cannot lock out the next.
