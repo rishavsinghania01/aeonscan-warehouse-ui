@@ -1,0 +1,38 @@
+name: Deploy UI to GitHub Pages
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: warehouse-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Build the site
+        env:
+          VITE_API_BASE_URL: ${{ vars.WAREHOUSE_API_URL }}
+        run: |
+          [[ "$VITE_API_BASE_URL" == https://* ]] || { echo 'Set the WAREHOUSE_API_URL repository variable to an HTTPS API origin.' >&2; exit 1; }
+          npm ci
+          npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: publish
+        uses: actions/deploy-pages@v4
