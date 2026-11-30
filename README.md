@@ -2,7 +2,7 @@
 
 A small warehouse management app with a 25-point floor map. Technicians move pallets through A1, auditors inspect stock and occupancy history, and admins manage user access.
 
-- [API repository and setup](https://github.com/rishavsinghania01/aeonscan-warehouse-api)
+- [API setup at the submitted commit](https://github.com/rishavsinghania01/aeonscan-warehouse-api/blob/3e7a029ccb6212d29752559163683652c65ed276/README.md)
 - [Design decisions](DESIGN.md)
 - [AI assistance and verification](AI_USAGE.md)
 
