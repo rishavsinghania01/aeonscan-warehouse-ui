@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: rishavsinghania01/aeonscan-warehouse-api
-          ref: 75f142c347363c3c2bc4d6deb681121d6b48cefb
+          ref: 3e7a029ccb6212d29752559163683652c65ed276
           path: api
       - uses: actions/setup-python@v5
         with:

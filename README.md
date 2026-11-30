@@ -26,7 +26,14 @@ Hosted demo usernames are `demo_admin`, `demo_auditor`, and `demo_technician`. H
 
 ## Hosting
 
-The HTTPS demo is pending. The API can run on a PythonAnywhere free web app with persistent SQLite. The UI can deploy through the included GitHub Pages workflow once its API origin is configured.
+The React UI serves from `/app/` and the Django API serves from the origin on PythonAnywhere. The database persists in a SQLite file outside the public web directory.
+
+- [Hosted UI](https://rishavsinghania01.pythonanywhere.com/app/)
+- [Browser sign-in](https://rishavsinghania01.pythonanywhere.com/app/#/login)
+- [API origin](https://rishavsinghania01.pythonanywhere.com/) and [readiness endpoint](https://rishavsinghania01.pythonanywhere.com/health/)
+- [Deployment script and compiled client](https://github.com/rishavsinghania01/aeonscan-warehouse-ui/tree/pythonanywhere-build)
+
+The free web app is currently scheduled to remain enabled through December 30, 2026. The hosting account can extend it before that date.
 
 ## Tests
 
